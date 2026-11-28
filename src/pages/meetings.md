@@ -15,11 +15,16 @@ The Hidden Valleys Amateur Radio Club meets on the second Tuesday of each month 
 
 see [Repeater sections in Amateur Radio](./amateur-radio.md#beetown-repeater-n0wlu) for tuning paramters for the repeaters
 
-Sunday evenings, members meet at 7:30 PM on the Beetown (N0WLU) repeater at 146.895 (-0.6 offset) MHz with a PL tone of 114.8. All licensed amateur radio operators are welcome to check in.
+All nets are operated on the the Beetown (N0WLU) repeater at 146.895 (-0.6 offset) MHz with a PL tone of 114.8.
 
-Monday and Friday mornings, members meet at 7:00 AM on the same Beetown repeater. These nets are also open to all licensed amateur radio operators.
+### Sunday night net
+Sunday evenings, members meet at 7:30 PM. All licensed amateur radio operators are welcome to check in. Controlled by Mike Chulafish NG9B
 
-Tuesday evenings (all Tuesdays of the month except the 2nd - which is our meeting night), Newer members are invited to join us on at 7:30 PM the same repeater. This "Newbie" net is geared to help new hams ease in to being on the air.
+### Bigpatch Net
+Monday and Friday mornings, members meet at 7:00 AM. These nets are also open to all licensed amateur radio operators. Controlled by Alvin Bontrenger KC9MCC
+
+### Newbie Net
+Tuesday evenings (all Tuesdays of the month except the 2nd - which is our meeting night), members - new and established - are invited to join us on at 7:30 PM. This "Newbie" net is geared to help new hams ease in to being on the air.  Controlled by Mike Dalecki WU90
 
 ## Notes
 
