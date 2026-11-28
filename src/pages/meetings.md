@@ -27,7 +27,7 @@ Monday and Friday mornings, members meet at 7:00 AM. These nets are also open to
 
 ### Newbie Net
 
-Tuesday evenings (all Tuesdays of the month except the 2nd - which is our meeting night), members - new and established - are invited to join us on at 7:30 PM. This "Newbie" net is geared to help new hams ease in to being on the air. Controlled by Mike Dalecki WU90
+Tuesday evenings (all Tuesdays of the month except the 2nd - which is our meeting night), members - new and established - are invited to join us on at 7:30 PM. This "Newbie" net is geared to help new hams ease in to being on the air. Controlled by Mike Dalecki WU9O
 
 ## Notes
 
