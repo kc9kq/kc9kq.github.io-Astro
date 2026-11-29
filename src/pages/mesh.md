@@ -6,7 +6,7 @@ description: All you need to know about MeshCore and Meshtastic.
 
 ## LoRa in General
 
-The Mesh networks provide another means of off-grid communications in the 900 MHz band, using text messages. LoRa also allows for data communication and monitoring of sensors across the network. Three popular networks exist within the LoRa world, and the hardware works with all three. MeshCore and Meshtastic are two off-grid text-based messaging protocols for use as an alternate means of communications. What's used the most depends on what the area is accepting. For example, the plains states (Iowa, the Dakotas, Missouri) use Meshtastic almost exclusively (Though that's changing). Others, like Wisconsin, Michigan, Illinois and Minnesota focus on MeshCore.
+The mesh networks provide another means of off-grid communication in the 900 MHz band through text messages. LoRa also supports data communication and sensor monitoring across the network. Three popular networks exist within the LoRa world, and the hardware works with all three. MeshCore and Meshtastic are two off-grid, text-based messaging protocols that provide an alternative means of communication. Use varies by area. For example, the plains states (Iowa, the Dakotas, and Missouri) use Meshtastic almost exclusively, although that is changing. Other states, including Wisconsin, Michigan, Illinois, and Minnesota, focus on MeshCore.
 
 ## MeshCore
 
@@ -15,23 +15,23 @@ MeshCore is an open-source LoRa mesh platform for sending text off-grid — no i
 
 Its big idea is roles. Instead of every node relaying everything (which gets noisy fast), MeshCore splits the network into companions, repeaters, and room servers. Companion radios don’t rebroadcast by default, so the airwaves stay clear and the mesh scales cleanly — you grow coverage by placing repeaters up high, not by adding chatter. (lifted from [RFLab.io: MeshCore](https://rflab.io/topics/MeshCore.html))
 
-HVARC members have been participating in MeshCore activity since 2026 Along with UWP-ARC (UW Platteville's student club) to install repeaters, beginning in Platteville. The area backbone repeater is **UWP-1-Platteville-Mound**, which covers a wide area of Grant, Iowa and Lafayette Counties and links us to the rest of the **Dubuque mesh**, to **Madison Mesh** and beyond. The UWP Club has also installed a campus repeater on Ottensman Hall's roof, **UWP-6-Otts**. Both of these repeaters been installed high enough to be connected to from potentially as far away as Potosi, Lancaster, and Hazel Green. It is part of a larger scale mesh centering around Madison and includes Dodgeville, Janesville/Beloit, Portage, Sauk City, and beyond to Milwaukee and Chicago. HVARC and UWP-ARC are working to install a repeater on the Hospital roof to take advantage of its location on high ground and its line of sight around the area.
+HVARC members have participated in MeshCore activities since 2026. Along with UWP-ARC (UW-Platteville's student club), they began installing repeaters in Platteville. The area's backbone repeater is **UWP-1-Platteville-Mound**, which covers a wide area of Grant, Iowa, and Lafayette counties and links us to the rest of the **Dubuque mesh**, **Madison mesh**, and beyond. The UWP Club has also installed a campus repeater on the roof of Ottensman Hall, **UWP-6-Otts**. Both repeaters are installed high enough to potentially connect with stations in Potosi, Lancaster, and Hazel Green. The network is part of a larger-scale mesh centered around Madison that includes Dodgeville, Janesville/Beloit, Portage, Sauk City, and areas beyond Milwaukee and Chicago. HVARC and UWP-ARC are working to install a repeater on the hospital roof to take advantage of its high location and line of sight over the area.
 
-The long term goal will be assisting in establishing meshes in neighboring counties in Illinois, Iowa, and Wisconsin along the Mississippi River - and helping to support/train users and maintainers.
+The long-term goal is to assist with establishing meshes in neighboring counties in Illinois, Iowa, and Wisconsin along the Mississippi River and to help support and train users and maintainers.
 
-Individual members have already set up companion radios (used with smart phone apps to send messages and manage repeaters) ,installed MeshCore repeaters on their homes, and/or set up observers and room servers.
+Individual members have already set up companion radios (used with smartphone apps to send messages and manage repeaters), installed MeshCore repeaters at their homes, and/or set up observers and room servers.
 
-As MeshCore is a networked mesh, strategic placement of repeaters goes a long way to making sure data is properly and efficiently transmitted/received. Room Servers provide a means of message storage for later retrieval. Either of these can double as the role of "Observer", which collects info on repeaters and rooms and maps them for reference. [RFLab.io](https://rflab.io/index.html). Tools are present to help set up infrastructure in your home, as well as for large scale tower installs.
+With a networked mesh such as MeshCore, the strategic placement of repeaters helps ensure that data is transmitted and received efficiently. Room servers provide a means of storing messages for later retrieval. Repeaters or room servers can also serve as "observers," which collect information on repeaters and rooms and map them for reference. [RFLab.io](https://rflab.io/index.html) provides tools to help set up infrastructure at home and for large-scale tower installations.
 
 ### Resources
 
 - [Official Site](https://MeshCore.io) - [Discord](https://discord.gg/9CuBE47KR)
   - [MeshCore docs](https://docs.MeshCore.io/?utm_source=chatgpt.com)
-- [RFLab.io](https://rflab.io) - [Discord](https://discord.gg/SRxKpRWrBQ)- Wisconsin-based community dedicated to promoting and providing resources on mesh - focusing on MeshCore tools
-  - CoreScope: live monitor of the mesh network worldwide as the hop from repeater to repeater, with details of the packet types for examination and improvement
-  - Tower Map: Map of existing Wisconsin towers that could be candidates for new wide-area repeaters - with a tool to calculate reachability.
-- [Meshmapper](https://meshmapper.net/) - [Discord](https://discord.gg/KbqcJVzYP): A real-time map of repeaters/room servers and a grid-based record of coverage mapped to the repeaters. Crowdsourced through the act of "wardriving" (pinging repeaters on the fly along roads)
-  - Region maps: [DBQ](https://dbq.meshmapper.net) our region, [MSN](https://msn.meshmapper.net/) our sister region (Iowa County, WI)
+- [RFLab.io](https://rflab.io) - [Discord](https://discord.gg/SRxKpRWrBQ): Wisconsin-based community dedicated to promoting mesh networking and providing resources, with a focus on MeshCore tools.
+  - CoreScope: Live monitor of the mesh network worldwide as packets hop from repeater to repeater, with details of packet types for examination and improvement.
+  - Tower Map: Map of existing Wisconsin towers that could be candidates for new wide-area repeaters, with a tool to calculate reachability.
+- [Meshmapper](https://meshmapper.net/) - [Discord](https://discord.gg/KbqcJVzYP): A real-time map of repeaters and room servers and a grid-based record of coverage mapped to the repeaters. Crowdsourced through wardriving, or pinging repeaters along roads.
+  - Region maps: [DBQ](https://dbq.meshmapper.net) is our region; [MSN](https://msn.meshmapper.net/) is our sister region (Iowa County, Wisconsin).
 
 ## Meshtastic
 
@@ -39,7 +39,7 @@ Meshtastic turns an inexpensive radio board into a node on a self-healing mesh n
 
 It runs over LoRa (Long Range) radio in a license-free band, so anyone can use it — no ham license, no SIM card, no monthly bill. Messages are encrypted with AES-256 by default. It’s a favorite for hiking, overlanding, events, emergency prep, and just covering a town with a community network.
 
-While there are opportunities for working with Meshtastic in Dubuque and beyond into Iowa, and it's alive in parts of Wisconsin such as Milwaukee. we have had little luck in getting going with this form of mesh. However if individual members wish to participate, they are welcome to. (lifted from [RFLab.io: Meshtastic](https://rflab.io/topics/meshtastic.html))
+There are opportunities to work with Meshtastic in Dubuque and beyond in Iowa, and it is active in parts of Wisconsin such as Milwaukee. However, we have had little success getting started with this form of mesh. Individual members are welcome to participate if they wish. (Adapted from [RFLab.io: Meshtastic](https://rflab.io/topics/meshtastic.html))
 
 ### Resources
 
