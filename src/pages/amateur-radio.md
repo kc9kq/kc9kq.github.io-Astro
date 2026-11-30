@@ -1,7 +1,7 @@
 ---
 layout: ../layouts/SiteLayout.astro
 title: Amateur Radio
-description: All you need to know about Amateur radio.
+description: All you need to know about amateur radio.
 ---
 
 <img src="../images/homebase_antenna.webp" alt="Amateur radio base station and antennas" width="400" style="float: left; margin: 5px;">Amateur — “ham” — radio is a licensed service for experimentation and communication across an enormous range of bands and modes. It’s where you go when you want to build, tinker, and reach further than any consumer radio allows.
@@ -10,27 +10,27 @@ Yes, it takes a test — but the entry-level Technician exam is very approachabl
 
 ## Operating
 
-As a licensed operator, you are assigned a call sign. You use that to identify yourself while talking or keying on air. The two most common ways of communication are Phone (voice) and (optionally) CW (Continuous Wave/Morse Code). An Additional method is via digital (dat).
+As a licensed operator, you are assigned a call sign. You use it to identify yourself while talking or transmitting. The two most common modes of communication are phone (voice) and, optionally, CW (continuous wave/Morse code). Digital modes are another option.
 
 ## Getting a License
 
-To get a license and a call sign, you will need to pass the Technician exam. Additional exams that you can take are the General and the amateur Extra. Each grants you access to slices of the radio spectrum (Bands). Technician grants you VHF, UHF, and a slice of HF. General gives you most of the HF spectrum, amateur Extra gives you the rest. Exams are regularly proctored in the area. Contact one of us for more information and where to start/go next.
+To get a license and a call sign, you must pass the Technician exam. You can also take the General and Amateur Extra exams. Each grant access to additional portions of the radio spectrum (bands). The Technician license grants access to VHF, UHF, and a portion of HF. The General license provides access to most of the HF spectrum, while Amateur Extra provides access to the remainder. Exams are regularly proctored in the area. Contact one of us for more information about getting started or advancing to the next license level.
 
-Study guides are available online or in the Google Play or Apple App store. One of our of favorites is [KB6NU's No-Nonsense Study Guide](https://www.kb6nu.com/study-guides/)
+Study guides are available online or in the Google Play or Apple App Store. One of our favorites is [KB6NU's No-Nonsense Study Guide](https://www.kb6nu.com/study-guides/).
 
-As an incentive, if you are a club member that is not yet licensed, you can receive a **free handheld radio** upon passing your license (Technician) exam and getting your call sign.
+As an incentive, if you are a club member who is not yet licensed, you can receive a **free handheld radio** after passing the Technician exam and receiving your call sign.
 
 ## Hardware
 
-You can set up a base station transceiver and an antenna - also if necessary a tuner and amplifier. There are a wide variety of off-the-shelf stations and antenna with connection cables available. You can also make your own antenna. strategically mount and tune the antenna to connect with repeaters and optimum contact finding. A TV tower is ideal, but not everyone has one nowadays, so mounting to a roof or a supported pole are good alternatives. Handheled radios (k.k.a "handie talkies") and Mobile setups for a car or for remote setups are also available. Take care to protect your equipment from weather. Our club members are available to help out with installing your equipment
+You can set up a base station transceiver and antenna, along with a tuner and amplifier if necessary. A wide variety of off-the-shelf stations and antennas with connection cables are available, and you can also make your own antenna. Mount and tune the antenna strategically to connect with repeaters and find contacts. A TV tower is ideal, but not everyone has one, so mounting it on a roof or a supported pole is a good alternative. Handheld radios ("handie-talkies") and mobile setups for a car or remote location are also available. Take care to protect your equipment from weather. Our club members are available to help install your equipment.
 
 <img src="../images/ham_repeater.JPG" alt="Amateur radio repeater" width="350" class="repeater-image">
 
 ### Beetown Repeater (N0WLU)
 
-The club sponsors and operates the Beetown, WI 2-meter band (VHF) to support local conversation over the air as well as various nets.
+The club sponsors and operates the Beetown, Wisconsin, 2-meter (VHF) repeater to support local conversations over the air and various nets.
 
-repeater connection tuning:
+Repeater connection information:
 
 | Callsign and Use               | Frequency   | Offset   | PL Tone  | Location |
 | ------------------------------ | ----------- | -------- | -------- | -------- |
@@ -40,13 +40,13 @@ repeater connection tuning:
 
 ### Hospital Repeater (KC9KQ)
 
-The Club also sponsors and operates the Southwest Health Hospital 70 cm band (UHF) repeater. This repeater serves as a low-power connection to the Beetown repeater for handheld radios (handie talkies) around southern Grant and western Lafayette County WI which cannot transmit the power needed to connect to Beetown directly.
+The club also sponsors and operates the Southwest Health Hospital 70 cm (UHF) repeater. This repeater provides a low-power connection to the Beetown repeater for handheld radios ("handie-talkies") around southern Grant and western Lafayette counties in Wisconsin that cannot transmit with enough power to reach Beetown directly.
 
-| Callsign and Use                                 | Frequency   | Offset  | PL Tone  | Location   |
-| ------------------------------------------------ | ----------- | ------- | -------- | ---------- |
-| KC9KQ (70cm low power for handheld transmission) | 444.325 MHz | 5.0 MHz | 131.8 Hz | Plattville |
+| Callsign and Use                                  | Frequency   | Offset  | PL Tone  | Location    |
+| ------------------------------------------------- | ----------- | ------- | -------- | ----------- |
+| KC9KQ (70 cm low power for handheld transmission) | 444.325 MHz | 5.0 MHz | 131.8 Hz | Platteville |
 
-repeater connection tuning
+Repeater connection information:
 444.325 MHz, Offset - 5.0 MHz, PL Tone 131.8 Hz
 
 <!--## Bridgeport/Prairie du Chien Repeater (KE1THA)
@@ -58,15 +58,15 @@ repeater connection tuning
 
 ## Remote Ham Radio
 
-The service provides various stations to use on a "pay-as you go" basis, providing antenna arrays, amplifiers up to 1500W, SSB, CW and FT8 modes and integrated logging synchronized to LoTW and Club Log. A good service for on-the-go memebers and those who are unable to install antennas due to restrictions imposed by HOAs or rental owners.
+The service provides access to stations on a pay-as-you-go basis, including antenna arrays, amplifiers up to 1,500 watts, SSB, CW, and FT8 modes, and integrated logging synchronized with LoTW and Club Log. It is useful for members who travel and for those who cannot install antennas because of restrictions imposed by HOAs or landlords.
 
 - [Official Site](https://www.remotehamradio.com)
 
 ## ARES/RACES
 
-Short for "Amateur Radio Emergency Services / Radio Amateur Civil Emergency Service. This is a program supported by local organizations and clubs and hosted on area repeaters. HVARC member participate at their own discretion.
+ARES is short for "Amateur Radio Emergency Service," and RACES stands for "Radio Amateur Civil Emergency Service." These programs are supported by local organizations and clubs and operated through area repeaters. HVARC members participate at their own discretion.
 
-In addition to the above repeaters, other repeaters present but not sponsored by HCARC include:
+In addition to the repeaters above, HVARC does not sponsor the following repeaters:
 
 | Callsign and Use                        | Frequency   | Offset   | PL Tone  | Location          |
 | --------------------------------------- | ----------- | -------- | -------- | ----------------- |
