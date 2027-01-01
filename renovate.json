@@ -1,15 +1,10 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:recommended",
-    "abandonments:recommended"
-  ],
+  "extends": ["config:recommended", "abandonments:recommended"],
   "configMigration": true,
   "vulnerabilityAlerts": {
     "enabled": true,
-    "labels": [
-      "security"
-    ],
+    "labels": ["security"],
     "automerge": false,
     "vulnerabilityFixStrategy": "lowest"
   },
@@ -18,7 +13,5 @@
   },
   "automerge": false,
   "timezone": "America/Chicago",
-  "schedule": [
-    "* 0-4 * * *"
-  ]
+  "schedule": ["* 0-4 * * *"]
 }
