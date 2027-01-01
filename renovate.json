@@ -13,5 +13,12 @@
   },
   "automerge": false,
   "timezone": "America/Chicago",
-  "schedule": ["* 0-4 * * *"]
+  "schedule": ["* 0-4 * * *"],
+  "packageRules": [
+    {
+      "description": "Restrict TypeScript until Astro supports the native compiler",
+      "matchPackageNames": ["typescript"],
+      "allowedVersions": "!/^7\\.0\\./"
+    }
+  ]
 }

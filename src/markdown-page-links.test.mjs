@@ -50,7 +50,10 @@ test('leaves external, non-page, and fragment links unchanged', async () => {
    ]) {
       assert.ok(html.includes(`href="${href}"`), href);
    }
-   assert.ok(html.includes('src="./a.md"'));
+   assert.match(
+      html,
+      /<img\b[^>]*__ASTRO_IMAGE_="[^"]*&quot;src&quot;:&quot;\.\/a\.md&quot;/,
+   );
 });
 
 test('leaves links from Markdown outside the pages directory unchanged', async () => {
