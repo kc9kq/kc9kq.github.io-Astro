@@ -14,7 +14,7 @@ As a licensed operator, you are assigned a call sign. You use it to identify you
 
 ## Getting a License
 
-To get a license and a call sign, you must pass the Technician exam. You can also take the General and Amateur Extra exams. Each grant access to additional portions of the radio spectrum (bands). The Technician license grants access to VHF, UHF, and a portion of HF. The General license provides access to most of the HF spectrum, while Amateur Extra provides access to the remainder. Exams are regularly proctored in the area. Contact one of us for more information about getting started or advancing to the next license level.
+To get a license and a call sign, you must pass the Technician exam. You can also take the General and Amateur Extra exams. Each grant access to additional portions of the radio spectrum (bands). The Technician license grants access to VHF, UHF, and a very limited portion of HF. The General license provides access to most of the HF spectrum, while Amateur Extra provides access to the remainder. Exams are regularly proctored in the area. Contact one of us for more information about getting started or advancing to the next license level.
 
 Study guides are available online or in the Google Play or Apple App Store. One of our favorites is [KB6NU's No-Nonsense Study Guide](https://www.kb6nu.com/study-guides/).
 
@@ -22,29 +22,33 @@ As an incentive, if you are a club member who is not yet licensed, you can recei
 
 ## Hardware
 
-You can set up a base station transceiver and antenna, along with a tuner and amplifier if necessary. A wide variety of off-the-shelf stations and antennas with connection cables are available, and you can also make your own antenna. Mount and tune the antenna strategically to connect with repeaters and find contacts. A TV tower is ideal, but not everyone has one, so mounting it on a roof or a supported pole is a good alternative. Handheld radios ("handie-talkies") and mobile setups for a car or remote location are also available. Take care to protect your equipment from weather. Our club members are available to help install your equipment.
+You can set up a base station transceiver and antennas, along with a tuner and amplifier if necessary. A wide variety of off-the-shelf stations and antennas with connection cables are available, and you can also make your own antenna. Mount and tune the antenna strategically to connect with repeaters and find contacts. A TV tower is ideal, but not everyone has one, so mounting it on a roof or a supported pole is a good alternative. Handheld radios ("handie-talkies") and mobile setups for a car or remote location are also available. Take care to protect your equipment from weather. Our club members are available to help install your equipment.
 
 <img src="../images/ham_repeater.JPG" alt="Amateur radio repeater" width="350" class="repeater-image">
 
-### Beetown Repeater (N0WLU)
+### Repeaters
 
-The club sponsors and operates the Beetown, Wisconsin, 2-meter (VHF) repeater to support local conversations over the air and various nets.
+The club sponsors and maintains two repeaters in the area, both identified by the club's callsign, KC9KQ. Setup and usage is detailed below.
+
+#### Beetown Repeater
+
+The Beetown, Wisconsin, 2-meter (VHF) repeater supports local conversations over the air and hosts the Sunday Night, Monday/Friday BigPatch, and Tuesday Newbie Nets.
 
 Repeater connection information:
 
-| Callsign and Use               | Frequency   | Offset   | PL Tone  | Location |
-| ------------------------------ | ----------- | -------- | -------- | -------- |
-| N0WLU (2-meter relay repeater) | 146.895 MHz | -0.6 MHz | 114.8 Hz | Beetown  |
+| Callsign | Frequency   | Offset   | PL Tone  | Location |
+| -------- | ----------- | -------- | -------- | -------- |
+| KC9KQ    | 146.895 MHz | -0.6 MHz | 114.8 Hz | Beetown  |
 
 - [Echolink](https://www.echolink.org/) available ([KC9MCC-R](https://www.repeaterbook.com/repeaters/echolink/node_status.php?node=930729&type=search))
 
-### Hospital Repeater (KC9KQ)
+#### Hospital Repeater, Platteville
 
 The club also sponsors and operates the Southwest Health Hospital 70 cm (UHF) repeater. This repeater provides a low-power connection to the Beetown repeater for handheld radios ("handie-talkies") around southern Grant and western Lafayette counties in Wisconsin that cannot transmit with enough power to reach Beetown directly.
 
-| Callsign and Use                                  | Frequency   | Offset  | PL Tone  | Location    |
-| ------------------------------------------------- | ----------- | ------- | -------- | ----------- |
-| KC9KQ (70 cm low power for handheld transmission) | 444.325 MHz | 5.0 MHz | 131.8 Hz | Platteville |
+| Callsign and Use | Frequency   | Offset  | PL Tone  | Location    |
+| ---------------- | ----------- | ------- | -------- | ----------- |
+| KC9KQ            | 444.325 MHz | 5.0 MHz | 131.8 Hz | Platteville |
 
 Repeater connection information:
 444.325 MHz, Offset - 5.0 MHz, PL Tone 131.8 Hz
