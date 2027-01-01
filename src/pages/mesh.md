@@ -15,13 +15,13 @@ MeshCore is an open-source LoRa mesh platform for sending text off-grid — no i
 
 Its big idea is roles. Instead of every node relaying everything (which gets noisy fast), MeshCore splits the network into companions, repeaters, and room servers. Companion radios don’t rebroadcast by default, so the airwaves stay clear and the mesh scales cleanly — you grow coverage by placing repeaters up high, not by adding chatter. (lifted from [RFLab.io: MeshCore](https://rflab.io/topics/MeshCore.html))
 
-HVARC members have participated in MeshCore activities since 2026. Along with UWP-ARC (UW-Platteville's student club), they began installing repeaters in Platteville. The area's backbone repeater is **UWP-1-Platteville-Mound**, which covers a wide area of Grant, Iowa, and Lafayette counties and links us to the rest of the **Dubuque mesh**, **Madison mesh**, and beyond. **UWP-7-Hospital** (also installed by UWP-ARC with some assistance of members of HVARC) sits atop the Southwest Health main building's upper roof and has nearly equal coverage of the area as the Platteville Mound repeater. The UWP Club has also installed a campus repeater on the roof of Ottensman Hall, **UWP-6-Otts**. Both repeaters are installed high enough to potentially connect with stations in Potosi, Lancaster, and Hazel Green. The network is part of a larger-scale mesh centered around Madison that includes Dodgeville, Janesville/Beloit, Portage, Sauk City, and areas beyond Milwaukee and Chicago.
+HVARC members have participated in MeshCore activities since 2026. Some HVARC members assisted UWP-ARC (UW-Platteville's student club) with installing repeaters in Platteville. The area's backbone repeaters are **UWP-1-Platteville-Mound** mounted to a building atop the Platte Mound by the "M" and **UWP-7-Hospital** (some assistance of members of HVARC) sits atop the Southwest Health main building's upper roof, which cover a wide area of Grant, Iowa, and Lafayette counties and links us to the rest of the **Dubuque mesh**, **Madison mesh**, and beyond. Both repeaters are installed high enough to potentially connect with stations in Potosi, Lancaster, and Hazel Green. The UWP Club has also installed a campus repeater on the roof of Ottensman Hall, **UWP-6-Otts**. Members of HVARC have also assisted in installing repeaters in Hazel Green. The network is part of a larger-scale mesh centered around Madison that includes Dodgeville, Janesville/Beloit, Portage, Sauk City, and areas beyond Milwaukee and Chicago.
 
 The long-term goal is to assist with establishing meshes in neighboring counties in Illinois, Iowa, and Wisconsin along the Mississippi River and to help support and train users and maintainers.
 
 Individual members have already set up companion radios (used with smartphone apps to send messages and manage repeaters), installed MeshCore repeaters at their homes, and/or set up observers and room servers.
 
-With a networked mesh such as MeshCore, the strategic placement of repeaters helps ensure that data is transmitted and received efficiently. Room servers provide a means of storing messages for later retrieval. Repeaters or room servers can also serve as "observers," which collect information on repeaters and rooms and map them for reference. [RFLab.io](https://rflab.io/index.html) provides tools to help set up infrastructure at home and for large-scale tower installations.
+With a networked mesh such as MeshCore, the strategic placement of repeaters helps ensure that data is transmitted and received efficiently. Room servers provide a means of storing messages for later retrieval. Companions, repeaters or room servers can also serve as "observers," which collect information on repeaters and rooms and map them for reference. [RFLab.io](https://rflab.io/index.html) provides tools to help set up infrastructure at home and for large-scale tower installations.
 
 ### Resources
 
@@ -30,8 +30,17 @@ With a networked mesh such as MeshCore, the strategic placement of repeaters hel
 - [RFLab.io](https://rflab.io) - [Discord](https://discord.gg/SRxKpRWrBQ): Wisconsin-based community dedicated to promoting mesh networking and providing resources, with a focus on MeshCore tools.
   - CoreScope: Live monitor of the mesh network worldwide as packets hop from repeater to repeater, with details of packet types for examination and improvement.
   - Tower Map: Map of existing Wisconsin towers that could be candidates for new wide-area repeaters, with a tool to calculate reachability.
-- [Meshmapper](https://meshmapper.net/) - [Discord](https://discord.gg/KbqcJVzYP): A real-time map of repeaters and room servers and a grid-based record of coverage mapped to the repeaters. Crowdsourced through wardriving, or pinging repeaters along roads.
+- [Meshmapper](https://meshmapper.net/) - [Discord](https://discord.gg/KbqcJVzYP): A real-time map of repeaters and room servers and a grid-based record of coverage mapped to the repeaters along with repeater statistics. Crowdsourced through wardriving or pinging repeaters along roads, and observer collected data.
   - Region maps: [DBQ](https://dbq.meshmapper.net) is our region; [MSN](https://msn.meshmapper.net/) is our sister region (Iowa County, Wisconsin).
+
+#### Local MeshMapper map
+
+Focused on the active mesh around Platteville down to Hazel Green
+
+<!-- markdownlint-disable-next-line MD033 -->
+<iframe title="Local MeshMapper repeater and coverage map" src="https://dbq.meshmapper.net/?preset=all&amp;m=std&amp;l=rep.rcov.nz&amp;cm=std&amp;lat=42.63668&amp;lon=-90.44716&amp;zoom=11.28" loading="lazy" style="width: 100%; height: 900px; border: 0;"></iframe>
+
+[Open the map on MeshMapper](https://dbq.meshmapper.net/?preset=all&m=std&l=rep.rcov.nz&cm=std&lat=42.63668&lon=-90.44716&zoom=11.28)
 
 ## Meshtastic
 

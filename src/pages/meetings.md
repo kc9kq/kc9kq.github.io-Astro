@@ -11,11 +11,17 @@ The Hidden Valleys Amateur Radio Club meets on the second Tuesday of each month 
 - July's meeting is the summer picnic, usually held at the Platteville Museum unless otherwise announced.
 - December's meeting is replaced by the annual holiday party. The location and date are decided one month in advance.
 
+### Directions to meeting room in Hospital
+
+Enter either the central entrance (Blue canopy) or Emergency entrance on the Main Floor, then proceed to the stair/elevator across from the central entrance and go down to the lower level. then go left to Room A/B (labeled as areaa 5 on lower level map). Members usually park in the lot to the right of the main lot entrance nearest to the Emergency entrance. (visit link below to view maps)
+
+[Southwest Health floor maps for finding the room](https://www.southwesthealth.org/patients-visitors/)
+
 ## On-the-Air Nets
 
-See the [Repeater sections in Amateur Radio](./amateur-radio.md#beetown-repeater-n0wlu) for tuning parameters for the repeaters.
+See the [Repeater sections in Amateur Radio](./amateur-radio.md#beetown-repeater) for tuning parameters for the repeaters.
 
-All nets are operated on the Beetown (N0WLU) repeater at 146.895 MHz (-0.6 MHz offset) with a PL tone of 114.8 Hz.
+All nets are operated on the Beetown repeater at 146.895 MHz (-0.6 MHz offset) with a PL tone of 114.8 Hz.
 
 ### Sunday night net
 
